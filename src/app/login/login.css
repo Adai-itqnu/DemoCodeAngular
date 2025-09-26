@@ -1,0 +1,50 @@
+/* Định dạng cho khung đăng nhập */
+.login-container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Tiêu đề */
+.login-container h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Input */
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-bottom: 2px solid #00c4ff;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+}
+
+/* Nút đăng nhập */
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(90deg, #ff00cc, #3333ff);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover hiệu ứng cho nút */
+.login-container button:hover {
+  opacity: 0.9;
+}

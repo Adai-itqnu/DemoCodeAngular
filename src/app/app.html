@@ -1,0 +1,5 @@
+<main class="main">
+  <h1>Welcome to Stock Market App!</h1>
+  <app-stock-item [stocks]="stocks"></app-stock-item>
+  <create-stock (stockCreated)="onStockCreated($event)"></create-stock>
+</main>

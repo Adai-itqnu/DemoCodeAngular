@@ -1,0 +1,34 @@
+<div class="title-create">
+    <h1>Create Stock Form</h1>
+    <p>The following element changes from green to red when it is invalid</p>
+    <input type="text" name="name" id="name" [(ngModel)]="stock.name" required 
+          minlength="3"
+          placeholder="Stock name"   
+          [ngClass]="isNameValid ? 'positive' : 'negative'">
+
+    <p>The following element changes form yellow to red when it has been modified</p>
+    <input type="text" [(ngModel)]="stock.code" placeholder="code"
+            [ngClass]="isCodeChanged ? 'unchange' : 'change'">
+    
+    <p>The following element change from yellow to red when it is visited by the user , regardless of change</p>
+    <input type="number" [(ngModel)]="stock.price" placeholder="price"
+        (blur)="onPriceBlur()"
+        [ngClass]="priceTouched ? 'unchange' : 'change'"> <br> <br>
+
+  <label for="exchange">Sàn giao dịch : </label>
+<select id="exchange" [(ngModel)]="exchange" required>
+  <option value="">-- Chọn sàn --</option>
+  <option *ngFor="let ex of exchanges" [value]="ex">{{ ex }}</option>
+</select>
+
+  <br> <br>
+  
+  <label>
+  <input type="checkbox" [(ngModel)]="confirmed" name="confirmed">
+  I confirm that the information provided above is accurate!
+</label>
+
+<br>
+  
+    <button (click)="onCreate()">Create</button>
+</div>

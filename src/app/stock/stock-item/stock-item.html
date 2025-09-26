@@ -1,0 +1,10 @@
+<div class="stock-list">
+  <h2>Stock Market</h2>
+  <div *ngFor="let stock of stocks" class="stock-container">
+    <div class="name">
+      {{ stock.name + ' (' + stock.code + ')' }}
+    </div>
+    <div class="{{ stock.isPositiveChange() ? 'positive' : 'negative' }}"> $ {{ stock.price }}</div>
+    <button (click)="toggleFavorite(stock)" [disabled]="stock.favorite">Add to favorite</button>
+  </div>
+</div>
